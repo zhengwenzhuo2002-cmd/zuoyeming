@@ -1,0 +1,23 @@
+project:
+  type: book
+  output-dir: docs    # 👈 删掉下划线，这是 GitHub Pages 的标准
+  resources: 
+    - my_slides.html  # 👈 确保这行是你幻灯片的准确文件名
+
+book:
+  title: "li_quarto"
+  author: "Norah Jones"
+  date: "3/13/2026"
+  chapters:
+    - index.qmd
+    - week2.qmd
+    - summary.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo     # 简化一下主题，防止 brand 主题找不到报错
+
+editor: source

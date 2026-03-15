@@ -1,0 +1,19 @@
+---
+title: "Week 2: Remote Sensing Sensors"
+---
+
+# Week 2: Remote Sensing Sensors
+
+This week, I studied the **Sentinel-2** satellite mission. Below is the interactive presentation that details the technical specifications and spectral bands.
+
+## My Weekly Presentation
+
+To view the slides in full screen, please click the blue button below. You can also use the interactive frame to browse the content directly.
+
+[View Full Screen Slides](my_slides.html){.btn .btn-primary role="button" target="_blank"}
+
+<br>
+
+quarto::quarto_render(output_format = "html")### Interactive Slides Preview
+
+\`\`\`{=html} <iframe src="my_slides.html" width="100%" height="550px" style="border: 1px solid #ccc;" allowfullscreen></iframe>
